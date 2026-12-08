@@ -28,37 +28,35 @@ I went all-in on building a formal analytics stack. I took coursework and comple
 To show my growth, I went back to the exact same Arlington health inspection file that started my journey.
 
 *Figure 1: Initial raw export showing unstandardized dates, blank fields, and inconsistent scoring.*
-![Raw Data Errors](<Before Cleaning.png>)
+![Raw Data Errors](<screenshots/Before Cleaning.png>)
 
 *Figure 2: Power Query transformation pipeline with standardized columns and sanitized data types.*
-![Power BI Cleaned Data](<After Cleaning.png>)
+![Power BI Cleaned Data](<screenshots/After Cleaning.png>)
 
 *Figure 3: Line-by-line audit log tracking all structural fixes and exception handling.*
-![Notepad Audit Log](<Audit Log.png>)
+![Notepad Audit Log](<screenshots/Audit Log.png>)
 
 Instead of just mapping the numbers as they were, I used Power BI to execute a full audit and data sanitation process across all 3,800+ rows:
 1. **Audited the Raw Data:** Identified input errors, text typos in facility names, inconsistent date formats, blank score entries, and misaligned record values.
 2. **Sanitized in Power BI:** Cleaned dirty inputs, standardized facility classifications, stripped hidden text characters, and established repeatable transformation steps to fix the underlying data logic.
 3. **Documented the Audit:** Created a detailed Notepad audit log detailing every single error identified and the exact cleaning steps taken.
-4. **Interactive Exception Visualization:** *Building now - follow updates on my [Tableau Public Profile](https://public.tableau.com/app/profile/chelsea.jones6204/vizzes)*
+4. **Interactive Exception Visualizations:** *Geographical map of all isnpections and table showing average score by establishment type- view on my [Tableau Public Profile](https://public.tableau.com/app/profile/chelseajones41/vizzes)*
    
 ## Project Files & Deliverables
 
 * [`Food_Establishments.csv`](Food_Establishments.csv) - Raw municipal export containing unstandardized fields and formatting exceptions.
 * [`Cleaned_Food_Establishments.pbix`](Cleaned_Food_Establishments.pbix) - Power BI file with full Power Query transformation pipeline.
 * [`Audit_Log_-_Food_Establishments.txt`](Audit_Log_-_Food_Establishments.txt) - Detailed Notepad log tracking all data hygiene rules and exceptions.
-* **Interactive Exception Dashboard:** *Building now - follow updates on my [Tableau Public Profile](https://public.tableau.com/app/profile/chelsea.jones6204/vizzes)*
 
 ## Credentials & Resume
 
 * **Education:** Associate of Applied Science in Business Administration - Dallas College
 * **Coursework & Credentials:**
    * Data Analytics Essentials - Cisco Networking Academy
-   * Introduction to Data Science - Cisco Networking Academy
-   * Python Essentials 1 - Cisco Networking Academy
-   * PL-300: Microsoft Power BI Data Analyst Associate 2026 - Udemy
-* **Resume:** [View / Download Full Resume (PDF)](Chelsea_Jones_Resume.docx)
+   * PL-300: Microsoft Power BI Data Analyst Associate 2026 - Udemy (In progress)
+* **Resume:** [View / Download Full Resume](Chelsea_Jones.docx)
 
 ### Connect & Contact
 * **LinkedIn:** [(https://www.linkedin.com/in/chelseajones41/)]
+* **Tableau:** [(https://public.tableau.com/app/profile/chelseajones41/vizzes)]
 * **Email:** [(mrschelsea.jones41@gmail.com)]
