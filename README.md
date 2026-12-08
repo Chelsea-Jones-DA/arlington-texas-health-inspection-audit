@@ -58,5 +58,5 @@ Instead of just mapping the numbers as they were, I used Power BI to execute a f
 
 ### Connect & Contact
 * **LinkedIn:** [(https://www.linkedin.com/in/chelseajones41/)]
-* **Tableau:** [(https://public.tableau.com/app/profile/chelseajones41/vizzes)]
+* **Tableau:** [(https://public.tableau.com/app/profile/chelseajones41/)]
 * **Email:** [(mrschelsea.jones41@gmail.com)]
